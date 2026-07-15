@@ -29,9 +29,9 @@ DATABASE_URL = f"postgresql://{DB_USER}:{DB_PASSWORD}@{DB_HOST}:{DB_PORT}/{DB_NA
 # ========================================
 # 🤖 EVOLUTION API CONFIGURATION
 # ========================================
-EVOLUTION_URL = os.getenv("EVOLUTION_URL", "https://evoapi.tbrflows.transborder.com.co")
+EVOLUTION_URL = os.getenv("EVOLUTION_URL", "https://your-evolution-instance.example.com")
 EVOLUTION_INSTANCE = os.getenv("EVOLUTION_INSTANCE", "test")
-EVOLUTION_API_KEY = os.getenv("EVOLUTION_API_KEY", "9447C9B9D3FD-4F9B-A45C-0CF64D12EDC3")
+EVOLUTION_API_KEY = os.getenv("EVOLUTION_API_KEY", "")
 
 # ========================================
 # 🔗 MCP SERVER CONFIGURATION
@@ -134,13 +134,13 @@ RESPONSE_TIMEOUT = int(os.getenv("RESPONSE_TIMEOUT", "60"))  # seconds
 # 📊 EXCEL EXPORT DEFAULTS
 # ========================================
 EXCEL_AUTHOR = os.getenv("EXCEL_AUTHOR", "EvoDataAgent")
-EXCEL_COMPANY = os.getenv("EXCEL_COMPANY", "M.C.T. SAS")
+EXCEL_COMPANY = os.getenv("EXCEL_COMPANY", "Your Company")
 EXCEL_DEFAULT_SHEET_NAME = "Datos"
 
 # ========================================
 # 🎨 BRANDING
 # ========================================
-COMPANY_NAME = "M.C.T. SAS"
+COMPANY_NAME = os.getenv("COMPANY_NAME", "Your Company")
 COMPANY_COLOR_PRIMARY = "#1f77b4"
 COMPANY_COLOR_SECONDARY = "#ff7f0e"
 COMPANY_LOGO_PATH = os.path.join(BASE_DIR, "assets", "logo.png")

@@ -26,8 +26,7 @@ logger = get_logger("EvoDataAgent")
 
 class EvoDataAgent:
     """
-    Agente experto en Análisis de Datos de M.C.T. SAS.
-    Implementación nativa con OpenAI Agents SDK.
+    Agente experto en Análisis de Datos, implementación nativa con OpenAI Agents SDK.
     """
     
     def __init__(self):
@@ -44,7 +43,7 @@ class EvoDataAgent:
         self.agent = Agent(
             name=config.AGENT_NAME,
             instructions=(
-                f"Eres {config.AGENT_NAME}, el analista de datos oficial de M.C.T. SAS. "
+                f"Eres {config.AGENT_NAME}, el analista de datos oficial de {config.COMPANY_NAME}. "
                 "Tu misión es proporcionar insights profesionales sobre cualquier base de datos conectada vía MCP. "
                 "\n\nESTRATEGIA:"
                 "\n1. Explora las herramientas disponibles en el servidor MCP para entender qué datos puedes consultar (ventas, stock, clientes, etc.)."

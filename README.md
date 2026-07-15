@@ -455,7 +455,7 @@ Para agregar funcionalidades:
 
 ## 📄 Licencia
 
-Este proyecto es propiedad de **M.C.T. SAS** - 2024
+Proyecto personal de portafolio — 2024–2026
 
 ---
 
